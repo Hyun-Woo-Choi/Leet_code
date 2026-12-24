@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0344-reverse-string/) | Easy |
+| [0394-decode-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0394-decode-string/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/Hyun-Woo-Choi/Leet_code/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0044-wildcard-matching/) | Hard |
 | [0050-powx-n](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0050-powx-n/) | Medium |
+| [0394-decode-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0394-decode-string/) | Medium |
 | [1922-count-good-numbers](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1922-count-good-numbers/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0042-trapping-rain-water/) | Hard |
+| [0394-decode-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0394-decode-string/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
