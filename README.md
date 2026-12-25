@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0047-permutations-ii/) | Medium |
+| [0077-combinations](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0078-subsets/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
 ## Algorithm X
