@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0038-count-and-say/) | Medium |
 | [0044-wildcard-matching](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0049-group-anagrams/) | Medium |
+| [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0125-valid-palindrome](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0242-valid-anagram/) | Easy |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0057-insert-interval/) | Medium |
 | [0078-subsets](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0118-pascals-triangle](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0118-pascals-triangle/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0037-sudoku-solver/) | Hard |
+| [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0994-rotting-oranges](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0994-rotting-oranges/) | Medium |
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0047-permutations-ii/) | Medium |
 | [0077-combinations](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -287,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0200-number-of-islands](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0207-course-schedule/) | Medium |
