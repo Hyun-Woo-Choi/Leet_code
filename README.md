@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0200-number-of-islands/) | Medium |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0217-contains-duplicate/) | Easy |
 | [0228-summary-ranges](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0228-summary-ranges/) | Easy |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0050-powx-n/) | Medium |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1922-count-good-numbers](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/1922-count-good-numbers/) | Medium |
 ## Euclidean Algorithm
@@ -389,4 +391,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
