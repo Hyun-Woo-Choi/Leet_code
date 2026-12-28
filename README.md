@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0038-count-and-say/) | Medium |
 | [0044-wildcard-matching](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0049-group-anagrams/) | Medium |
+| [0072-edit-distance](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0125-valid-palindrome](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0125-valid-palindrome/) | Easy |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0044-wildcard-matching/) | Hard |
 | [0045-jump-game-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0055-jump-game/) | Medium |
+| [0072-edit-distance](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0072-edit-distance/) | Medium |
 | [0118-pascals-triangle](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0118-pascals-triangle/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0152-maximum-product-subarray/) | Medium |
