@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0125-valid-palindrome](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0125-valid-palindrome/) | Easy |
+| [0212-word-search-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0212-word-search-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0344-reverse-string/) | Easy |
 | [0394-decode-string](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0394-decode-string/) | Medium |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0212-word-search-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0212-word-search-ii/) | Hard |
 | [0217-contains-duplicate](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0217-contains-duplicate/) | Easy |
 | [0228-summary-ranges](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0228-summary-ranges/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0200-number-of-islands/) | Medium |
+| [0212-word-search-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0212-word-search-ii/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0994-rotting-oranges](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0994-rotting-oranges/) | Medium |
 ## Backtracking
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0093-restore-ip-addresses/) | Medium |
+| [0212-word-search-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0212-word-search-ii/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -421,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0204-count-primes/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0212-word-search-ii](https://github.com/Hyun-Woo-Choi/Leet_code/tree/main/0212-word-search-ii/) | Hard |
 <!---LeetCode Topics End-->
